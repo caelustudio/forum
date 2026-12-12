@@ -6,7 +6,7 @@
   var API = (function () {
     var h = location.hostname;
     if (h === 'localhost' || h === '127.0.0.1' || h === '') return location.origin.replace(/:\d+$/, ':8099');
-    return 'https://caelus-terminal.app.workbuddy.host';
+    return 'https://terminal.caelus.top';
   })();
 
   var TOKEN_KEY = 'starid_token';
